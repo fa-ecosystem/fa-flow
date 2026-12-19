@@ -28,6 +28,13 @@
             <groupId>com.aizuda</groupId>
             <artifactId>flowlong-spring-boot-starter</artifactId>
             <version>1.2.7</version>
+            <exclusions>
+                <!-- fa-core 已引入 Spring Boot 3 对应的 MyBatis-Plus starter。 -->
+                <exclusion>
+                    <groupId>com.baomidou</groupId>
+                    <artifactId>mybatis-plus-boot-starter</artifactId>
+                </exclusion>
+            </exclusions>
         </dependency>
     </dependencies>
 
